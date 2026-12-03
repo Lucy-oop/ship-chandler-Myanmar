@@ -1,0 +1,18 @@
+{
+  "contact": {
+    "email": "shipchandlermyanmar@gmail.com",
+    "facebook_url": "https://www.facebook.com/shipchandlermyanmar",
+    "address_en": "Osaka, Osaka 530-0014, Japan",
+    "address_my": "Osaka, Osaka 530-0014, ဂျပန်",
+    "address_ja": "〒530-0014 大阪府大阪市"
+  },
+  "photos": {
+    "hero": "images/web/hero.webp",
+    "journey_1": "images/web/foodstuffs.webp",
+    "journey_2": "images/web/vessel.webp",
+    "journey_3": "images/web/heartwarming.webp",
+    "headquarters": "images/web/port.webp",
+    "about_main": "images/web/preparing.webp",
+    "about_small": "images/web/handoff.webp"
+  }
+}

@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
     navMap.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
 
     /* Stagger sibling reveals (port cards, journey, product categories) */
-    document.querySelectorAll(".port-grid, .journey, .products .container").forEach(group => {
+    document.querySelectorAll(".port-grid, .journey, #catalog").forEach(group => {
       [...group.children].filter(el => el.classList.contains("reveal"))
         .forEach((el, i) => el.style.setProperty("--d", `${Math.min(i, 5) * 0.1}s`));
     });
@@ -53,6 +53,8 @@ document.addEventListener("DOMContentLoaded", () => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); rev.unobserve(e.target); } });
     }, { rootMargin: "0px 0px -8% 0px" });
     document.querySelectorAll(".reveal").forEach(el => rev.observe(el));
+    /* used by js/cms.js for content it renders after load */
+    window.scmReveal = els => els.forEach(el => rev.observe(el));
   } else {
     document.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
   }

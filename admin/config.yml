@@ -1,0 +1,104 @@
+# ShipChandler Myanmar — content admin (Sveltia CMS, Decap-compatible config)
+# Open /admin on the live site and sign in with a GitHub token. See README.md.
+
+backend:
+  name: github
+  repo: Lucy-oop/ship-chandler-Myanmar
+  branch: main
+  commit_messages:
+    update: "Content: update {{slug}}"
+    uploadMedia: "Content: upload {{path}}"
+    deleteMedia: "Content: delete {{path}}"
+
+# Uploaded photos are saved here and referenced with a relative path,
+# so the site works both on GitHub Pages (/ship-chandler-Myanmar/) and a custom domain.
+media_folder: images/uploads
+public_folder: images/uploads
+
+site_url: https://lucy-oop.github.io/ship-chandler-Myanmar/
+logo_url: ../images/web/logo-mark.png
+
+collections:
+  - name: catalog
+    label: Products & Services
+    editor: { preview: false }
+    files:
+      - name: products
+        label: Product catalogue
+        file: content/products.json
+        fields:
+          - name: categories
+            label: Categories
+            label_singular: Category
+            widget: list
+            summary: "{{fields.title_en}}"
+            collapsed: true
+            fields:
+              - { name: title_en, label: "Category name (English)", widget: string }
+              - { name: title_my, label: "Category name (မြန်မာ)", widget: string, required: false }
+              - { name: title_ja, label: "Category name (日本語)", widget: string, required: false }
+              - { name: summary_en, label: "Short list under the name (English)", widget: string, required: false, hint: "e.g. Coffee, tea, dry tea leaves" }
+              - { name: summary_my, label: "Short list (မြန်မာ)", widget: string, required: false }
+              - { name: summary_ja, label: "Short list (日本語)", widget: string, required: false }
+              - name: icon
+                label: Icon
+                widget: select
+                default: box
+                options:
+                  - { label: "Cup (drinks)", value: cup }
+                  - { label: "Leaf (food)", value: leaf }
+                  - { label: "Candy (sweets)", value: candy }
+                  - { label: "Soap (personal items)", value: soap }
+                  - { label: "Box (other)", value: box }
+              - name: color
+                label: Colour
+                widget: select
+                default: c1
+                options:
+                  - { label: Tan, value: c1 }
+                  - { label: Green, value: c2 }
+                  - { label: Rose, value: c3 }
+                  - { label: Sea blue, value: c4 }
+              - name: products
+                label: Products
+                label_singular: Product
+                widget: list
+                summary: "{{fields.name_en}}"
+                collapsed: true
+                fields:
+                  - { name: image, label: Photo, widget: image, required: false, hint: "Landscape photo works best (4:3)." }
+                  - { name: name_en, label: "Name (English)", widget: string }
+                  - { name: name_my, label: "Name (မြန်မာ)", widget: string, required: false }
+                  - { name: name_ja, label: "Name (日本語)", widget: string, required: false }
+                  - { name: note_en, label: "Note — size, pack, price… (English)", widget: string, required: false }
+                  - { name: note_my, label: "Note (မြန်မာ)", widget: string, required: false }
+                  - { name: note_ja, label: "Note (日本語)", widget: string, required: false }
+
+  - name: site
+    label: Site settings
+    editor: { preview: false }
+    files:
+      - name: settings
+        label: Contact & photos
+        file: content/site.json
+        fields:
+          - name: contact
+            label: Contact details
+            widget: object
+            fields:
+              - { name: email, label: Email, widget: string, hint: "Shown on the site. The order form still sends to the address set in js/main.js." }
+              - { name: facebook_url, label: Facebook page URL, widget: string }
+              - { name: address_en, label: "Address (English)", widget: string }
+              - { name: address_my, label: "Address (မြန်မာ)", widget: string, required: false }
+              - { name: address_ja, label: "Address (日本語)", widget: string, required: false }
+          - name: photos
+            label: Page photos
+            widget: object
+            fields:
+              - { name: hero, label: "Home — big top photo", widget: image }
+              - { name: journey_1, label: "Home — journey photo 1 (packing)", widget: image }
+              - { name: journey_2, label: "Home — journey photo 2 (delivery)", widget: image }
+              - { name: journey_3, label: "Home — journey photo 3 (seafarer)", widget: image }
+              - { name: headquarters, label: "Home — headquarters card photo", widget: image }
+              - { name: about_main, label: "About Us — main photo", widget: image }
+              - { name: about_small, label: "About Us — small overlapping photo", widget: image }

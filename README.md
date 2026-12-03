@@ -1,6 +1,8 @@
 # ShipChandler Myanmar — website
 
-Plain HTML/CSS/JS. No build step: open `index.html`, or upload the whole folder to any static host.
+Plain HTML/CSS/JS. No build step. Products, page photos and contact details are edited in the admin panel (`/admin`) and stored in `content/*.json`.
+
+**Preview locally:** run `python3 -m http.server` in this folder and open http://localhost:8000. (Opening `index.html` by double-click still works, but the admin-edited content can't load from a `file://` page, so the Products page shows category headings only.)
 
 ## Structure (as the client asked)
 | Section | File |
@@ -16,20 +18,34 @@ All visible text is the client's copy. The English, Myanmar and Japanese version
 - `images/world-map.svg`: the international-routes map behind "Asian Ports".
 - `images/flags/`: country flags.
 
-### Product photos
-Add files with these names in `images/products/`. Each one replaces its placeholder tile automatically:
+- `images/samples/`: illustrated **sample** product images (marked "SAMPLE"). Replace them with real photos in the admin.
+- `images/uploads/`: photos uploaded through the admin.
 
-| Category | Files |
-|---|---|
-| 1. Drinks | `drinks-1.jpg`, `drinks-2.jpg`, `drinks-3.jpg` |
-| 2. Appetizer foods | `appetizers-1.jpg`, `appetizers-2.jpg`, `appetizers-3.jpg` |
-| 3. Sweets & snacks | `snacks-1.jpg`, `snacks-2.jpg`, `snacks-3.jpg` |
+## Admin panel (content editing)
+Open **`/admin`** on the live site, e.g. https://lucy-oop.github.io/ship-chandler-Myanmar/admin/
 
-Category 4 (Personal Necessary Items) has no photos, as in the brief.
+It uses [Sveltia CMS](https://github.com/sveltia/sveltia-cms) (free). Every save is a commit to this GitHub repository, and the live site updates a minute or two later. There is no server or database.
+
+What the admin can edit:
+| Admin section | What it changes | File |
+|---|---|---|
+| Products & Services → Product catalogue | Categories (name, short list, icon, colour) and their products (photo, name, note) in English / မြန်မာ / 日本語 | `content/products.json` |
+| Site settings → Contact & photos | Email, Facebook link, address; the hero, journey, headquarters and About Us photos | `content/site.json` |
+
+Blank Myanmar or Japanese fields fall back to English.
+
+### Signing in (one-time setup per admin)
+1. The admin needs a GitHub account with write access to this repository (repo **Settings → Collaborators**).
+2. They create a token: GitHub → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**. Repository access: *Only select repositories* → `ship-chandler-Myanmar`. Permissions: **Contents: Read and write**.
+3. On `/admin`, choose **Sign In Using Access Token** and paste it. The browser remembers it.
+
+("Sign In with GitHub" needs an extra OAuth helper service. The token method needs nothing else.)
+
+Admin settings (field labels, which repository it saves to) are in `admin/config.yml`.
 
 ## Request Supply form
 Fields: Contact Person Name, Ship Name\*, Ship Email\*, Desired Port\*, ETA to Port\*, Order Request Detail, and a Send button.
-Requests are emailed to **shipchandlermyanmar@gmail.com** through FormSubmit (free, no server).
+Requests are emailed to **shipchandlermyanmar@gmail.com** through FormSubmit (free, no server). This address is set in `js/main.js` (`ORDER_EMAIL`). Changing the email in the admin changes what the site *shows*, not where orders go.
 
 **One-time step:** the first time the form is sent, FormSubmit emails an activation link to that Gmail address. Click it once. Test this on the live site, because it may not work when the file is opened directly from your computer.
 

@@ -60,7 +60,7 @@
         <a class="btn btn-sun" href="request.html" data-i18n="nav.request">Request Supply</a>
       </div>
       <div class="hero-visual reveal">
-        <div class="photo main"><img src="images/web/hero.webp" alt="A seafarer on deck looking at a container ship in port at sunset" width="1900" height="818" fetchpriority="high"></div>
+        <div class="photo main"><img data-cms-img="hero" src="images/web/hero.webp" alt="A seafarer on deck looking at a container ship in port at sunset" width="1900" height="818" fetchpriority="high"></div>
       </div>
     </div>
   </section>
@@ -74,15 +74,15 @@
       <div class="journey-scroll reveal">
         <div class="journey">
         <figure class="journey-item">
-          <div class="photo"><img src="images/web/foodstuffs.webp" alt="Burmese snacks and foods packed into a ShipChandler Myanmar box" width="1100" height="825" loading="lazy" style="object-position:40% 50%"></div>
+          <div class="photo"><img data-cms-img="journey_1" src="images/web/foodstuffs.webp" alt="Burmese snacks and foods packed into a ShipChandler Myanmar box" width="1100" height="825" loading="lazy" style="object-position:40% 50%"></div>
           <span class="journey-badge"><svg><use href="#i-box"/></svg></span>
         </figure>
         <figure class="journey-item">
-          <div class="photo"><img src="images/web/vessel.webp" alt="Parcels being delivered to a vessel alongside" width="1200" height="675" loading="lazy" style="object-position:30% 50%"></div>
+          <div class="photo"><img data-cms-img="journey_2" src="images/web/vessel.webp" alt="Parcels being delivered to a vessel alongside" width="1200" height="675" loading="lazy" style="object-position:30% 50%"></div>
           <span class="journey-badge"><svg><use href="#i-ship"/></svg></span>
         </figure>
         <figure class="journey-item">
-          <div class="photo"><img src="images/web/heartwarming.webp" alt="A Myanmar seafarer smiling as he opens a box of Myanmar products" width="900" height="675" loading="lazy" style="object-position:35% 50%"></div>
+          <div class="photo"><img data-cms-img="journey_3" src="images/web/heartwarming.webp" alt="A Myanmar seafarer smiling as he opens a box of Myanmar products" width="900" height="675" loading="lazy" style="object-position:35% 50%"></div>
           <span class="journey-badge"><svg><use href="#i-heart"/></svg></span>
         </figure>
         </div>
@@ -98,13 +98,13 @@
       </div>
       <div class="ports-layout">
         <article class="hq reveal">
-          <div class="photo"><img src="images/web/port.webp" alt="ShipChandler Myanmar delivery truck at an international port" width="1000" height="563" loading="lazy"></div>
+          <div class="photo"><img data-cms-img="headquarters" src="images/web/port.webp" alt="ShipChandler Myanmar delivery truck at an international port" width="1000" height="563" loading="lazy"></div>
           <div class="hq-body">
             <span class="label" data-i18n="hq.label">Headquarters</span>
             <div class="hq-top"><img src="images/flags/jp.svg" alt=""><h3 data-i18n="hq.name">Osaka, Japan</h3></div>
             <ul class="info">
-              <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg><span data-i18n="hq.address"></span></li>
-              <li><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg><a href="mailto:shipchandlermyanmar@gmail.com">shipchandlermyanmar@gmail.com</a></li>
+              <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg><span data-i18n="hq.address" data-cms-address></span></li>
+              <li><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg><a href="mailto:shipchandlermyanmar@gmail.com" data-cms-email>shipchandlermyanmar@gmail.com</a></li>
             </ul>
           </div>
         </article>
@@ -139,8 +139,8 @@
   <section class="section about-sec" id="about">
     <div class="container about2">
       <div class="about-media reveal from-left">
-        <div class="photo am-main"><img src="images/web/preparing.webp" alt="The ShipChandler Myanmar team packing orders" width="1200" height="675" loading="lazy" style="object-position:38% 50%"></div>
-        <div class="photo am-sub"><img src="images/web/handoff.webp" alt="A parcel being handed over to a seafarer at port" width="1000" height="750" loading="lazy"></div>
+        <div class="photo am-main"><img data-cms-img="about_main" src="images/web/preparing.webp" alt="The ShipChandler Myanmar team packing orders" width="1200" height="675" loading="lazy" style="object-position:38% 50%"></div>
+        <div class="photo am-sub"><img data-cms-img="about_small" src="images/web/handoff.webp" alt="A parcel being handed over to a seafarer at port" width="1000" height="750" loading="lazy"></div>
         <div class="am-flags" aria-hidden="true">
           <img src="images/flags/jp.svg" alt=""><img src="images/flags/th.svg" alt=""><img src="images/flags/sg.svg" alt=""><img src="images/flags/ph.svg" alt=""><img src="images/flags/vn.svg" alt="">
         </div>
@@ -179,9 +179,9 @@
         </div>
         <div>
           <ul>
-            <li><a href="mailto:shipchandlermyanmar@gmail.com">shipchandlermyanmar@gmail.com</a></li>
-            <li><a href="https://www.facebook.com/shipchandlermyanmar" target="_blank" rel="noopener">facebook.com/shipchandlermyanmar</a></li>
-            <li data-i18n="hq.address">Osaka, Osaka 530-0014, Japan</li>
+            <li><a href="mailto:shipchandlermyanmar@gmail.com" data-cms-email>shipchandlermyanmar@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/shipchandlermyanmar" target="_blank" rel="noopener" data-cms-facebook data-cms-facebook-text>facebook.com/shipchandlermyanmar</a></li>
+            <li data-i18n="hq.address" data-cms-address>Osaka, Osaka 530-0014, Japan</li>
           </ul>
         </div>
       </div>
@@ -194,5 +194,6 @@
 
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
+<script src="js/cms.js"></script>
 </body>
 </html>

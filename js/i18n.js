@@ -211,6 +211,8 @@ function applyLang(lang) {
     b.setAttribute("aria-pressed", on);
   });
   try { localStorage.setItem("scm-lang", lang); } catch (e) {}
+  /* lets js/cms.js re-apply admin-edited content in the new language */
+  document.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
 }
 
 function t(key) {

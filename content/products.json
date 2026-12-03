@@ -1,0 +1,160 @@
+{
+  "categories": [
+    {
+      "title_en": "Drinks",
+      "title_my": "အချိုရည်များ",
+      "title_ja": "飲み物",
+      "summary_en": "Coffee, tea, dry tea leaves",
+      "summary_my": "ကော်ဖီ၊ လက်ဖက်ရည်၊ လက်ဖက်ခြောက်",
+      "summary_ja": "コーヒー、紅茶、乾燥茶葉",
+      "icon": "cup",
+      "color": "c1",
+      "products": [
+        {
+          "name_en": "3-in-1 Coffee Mix",
+          "name_my": "ကော်ဖီမစ်",
+          "name_ja": "3in1 コーヒーミックス",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/coffee-mix.svg"
+        },
+        {
+          "name_en": "Burmese Tea Mix",
+          "name_my": "လက်ဖက်ရည်မစ်",
+          "name_ja": "ミャンマー ミルクティーミックス",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/tea-mix.svg"
+        },
+        {
+          "name_en": "Dry Tea Leaves",
+          "name_my": "လက်ဖက်ခြောက်",
+          "name_ja": "乾燥茶葉",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/tea-leaves.svg"
+        }
+      ]
+    },
+    {
+      "title_en": "Appetizer Foods",
+      "title_my": "အမြည်းစာများ",
+      "title_ja": "おつまみ・前菜",
+      "summary_en": "Tea leaf salad, fried double beans, fried and roasted fishery products",
+      "summary_my": "လက်ဖက်သုပ်၊ ပဲကြီးလှော်၊ ကြော်ထားသော နှင့် ကင်ထားသော ငါးထုတ်ကုန်များ",
+      "summary_ja": "ラペットゥ（茶葉サラダ）、揚げそら豆、揚げ・焼き魚介加工品",
+      "icon": "leaf",
+      "color": "c2",
+      "products": [
+        {
+          "name_en": "Laphet (Pickled Tea Leaf)",
+          "name_my": "လက်ဖက်",
+          "name_ja": "ラペッ（発酵茶葉）",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/laphet.svg"
+        },
+        {
+          "name_en": "Fried Double Beans",
+          "name_my": "ပဲကြီးလှော်",
+          "name_ja": "揚げそら豆",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/fried-beans.svg"
+        },
+        {
+          "name_en": "Crispy Fried Fish",
+          "name_my": "ငါးခြောက်ကြော်",
+          "name_ja": "揚げ干し魚",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/fried-fish.svg"
+        }
+      ]
+    },
+    {
+      "title_en": "Sweets and Snacks",
+      "title_my": "မုန့်ချိုနှင့် မုန့်မျိုးစုံ",
+      "title_ja": "お菓子・スナック",
+      "summary_en": "",
+      "summary_my": "",
+      "summary_ja": "",
+      "icon": "candy",
+      "color": "c3",
+      "products": [
+        {
+          "name_en": "Palm Jaggery",
+          "name_my": "ထန်းလျက်",
+          "name_ja": "ヤシ糖（タンニェ）",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/jaggery.svg"
+        },
+        {
+          "name_en": "Tamarind Sweets",
+          "name_my": "မန်ကျည်းယို",
+          "name_ja": "タマリンド菓子",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/tamarind.svg"
+        },
+        {
+          "name_en": "Banana Chips",
+          "name_my": "ငှက်ပျောသီးကြော်",
+          "name_ja": "バナナチップス",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/banana-chips.svg"
+        }
+      ]
+    },
+    {
+      "title_en": "Personal Necessary Items",
+      "title_my": "ကိုယ်ရေးသုံး လိုအပ်ပစ္စည်းများ",
+      "title_ja": "身の回り品",
+      "summary_en": "",
+      "summary_my": "",
+      "summary_ja": "",
+      "icon": "soap",
+      "color": "c4",
+      "products": [
+        {
+          "name_en": "Thanaka Paste",
+          "name_my": "သနပ်ခါး",
+          "name_ja": "タナカ（天然化粧品）",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/thanaka.svg"
+        },
+        {
+          "name_en": "Herbal Soap",
+          "name_my": "ဆပ်ပြာ",
+          "name_ja": "ハーブ石けん",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/soap.svg"
+        },
+        {
+          "name_en": "Toothpaste",
+          "name_my": "သွားတိုက်ဆေး",
+          "name_ja": "歯みがき粉",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/samples/toothpaste.svg"
+        }
+      ]
+    }
+  ]
+}

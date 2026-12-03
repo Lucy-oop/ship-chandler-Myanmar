@@ -21,6 +21,7 @@
   <symbol id="i-soap" viewBox="0 0 24 24"><rect x="6.5" y="9" width="11" height="12" rx="3"/><path d="M10 9V6h4v3M12 6V3.5h3.5"/><path d="M9.5 14h5"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </svg>
 <header class="site-header">
@@ -56,39 +57,34 @@
 
   <section class="products">
     <div class="container">
-      <!-- Product photos: put files in images/products/ (drinks-1.jpg … snacks-3.jpg) and they appear automatically. -->
-      
-      <article class="pcat c1 reveal">
-        <div class="pcat-head">
-          <span class="pcat-ico"><svg><use href="#i-cup"/></svg></span>
-          <div><span class="pcat-num">01</span><h2 data-i18n="c1.t"></h2><p class="pcat-items" data-i18n="c1.items"></p></div>
-        </div>
-        <div class="pslots"><div class="pslot"><svg><use href="#i-cup"/></svg><img src="images/products/drinks-1.jpg" alt="" loading="lazy"></div><div class="pslot"><svg><use href="#i-cup"/></svg><img src="images/products/drinks-2.jpg" alt="" loading="lazy"></div><div class="pslot"><svg><use href="#i-cup"/></svg><img src="images/products/drinks-3.jpg" alt="" loading="lazy"></div></div>
-      </article>
-      
-      <article class="pcat c2 reveal">
-        <div class="pcat-head">
-          <span class="pcat-ico"><svg><use href="#i-leaf"/></svg></span>
-          <div><span class="pcat-num">02</span><h2 data-i18n="c2.t"></h2><p class="pcat-items" data-i18n="c2.items"></p></div>
-        </div>
-        <div class="pslots"><div class="pslot"><svg><use href="#i-leaf"/></svg><img src="images/products/appetizers-1.jpg" alt="" loading="lazy"></div><div class="pslot"><svg><use href="#i-leaf"/></svg><img src="images/products/appetizers-2.jpg" alt="" loading="lazy"></div><div class="pslot"><svg><use href="#i-leaf"/></svg><img src="images/products/appetizers-3.jpg" alt="" loading="lazy"></div></div>
-      </article>
-      
-      <article class="pcat c3 reveal">
-        <div class="pcat-head">
-          <span class="pcat-ico"><svg><use href="#i-candy"/></svg></span>
-          <div><span class="pcat-num">03</span><h2 data-i18n="c3.t"></h2></div>
-        </div>
-        <div class="pslots"><div class="pslot"><svg><use href="#i-candy"/></svg><img src="images/products/snacks-1.jpg" alt="" loading="lazy"></div><div class="pslot"><svg><use href="#i-candy"/></svg><img src="images/products/snacks-2.jpg" alt="" loading="lazy"></div><div class="pslot"><svg><use href="#i-candy"/></svg><img src="images/products/snacks-3.jpg" alt="" loading="lazy"></div></div>
-      </article>
-      
-      <article class="pcat c4 reveal">
-        <div class="pcat-head">
-          <span class="pcat-ico"><svg><use href="#i-soap"/></svg></span>
-          <div><span class="pcat-num">04</span><h2 data-i18n="c4.t"></h2></div>
-        </div>
-        
-      </article>
+      <!-- Filled from content/products.json by js/cms.js (edit it at /admin).
+           The headings below are the fallback if that file can't be loaded. -->
+      <div id="catalog">
+        <article class="pcat c1 reveal">
+          <div class="pcat-head">
+            <span class="pcat-ico"><svg><use href="#i-cup"/></svg></span>
+            <div><span class="pcat-num">01</span><h2 data-i18n="c1.t"></h2><p class="pcat-items" data-i18n="c1.items"></p></div>
+          </div>
+        </article>
+        <article class="pcat c2 reveal">
+          <div class="pcat-head">
+            <span class="pcat-ico"><svg><use href="#i-leaf"/></svg></span>
+            <div><span class="pcat-num">02</span><h2 data-i18n="c2.t"></h2><p class="pcat-items" data-i18n="c2.items"></p></div>
+          </div>
+        </article>
+        <article class="pcat c3 reveal">
+          <div class="pcat-head">
+            <span class="pcat-ico"><svg><use href="#i-candy"/></svg></span>
+            <div><span class="pcat-num">03</span><h2 data-i18n="c3.t"></h2></div>
+          </div>
+        </article>
+        <article class="pcat c4 reveal">
+          <div class="pcat-head">
+            <span class="pcat-ico"><svg><use href="#i-soap"/></svg></span>
+            <div><span class="pcat-num">04</span><h2 data-i18n="c4.t"></h2></div>
+          </div>
+        </article>
+      </div>
 
       <div class="thai-note reveal">
         <img src="images/flags/th.svg" alt="">
@@ -118,9 +114,9 @@
         </div>
         <div>
           <ul>
-            <li><a href="mailto:shipchandlermyanmar@gmail.com">shipchandlermyanmar@gmail.com</a></li>
-            <li><a href="https://www.facebook.com/shipchandlermyanmar" target="_blank" rel="noopener">facebook.com/shipchandlermyanmar</a></li>
-            <li data-i18n="hq.address">Osaka, Osaka 530-0014, Japan</li>
+            <li><a href="mailto:shipchandlermyanmar@gmail.com" data-cms-email>shipchandlermyanmar@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/shipchandlermyanmar" target="_blank" rel="noopener" data-cms-facebook data-cms-facebook-text>facebook.com/shipchandlermyanmar</a></li>
+            <li data-i18n="hq.address" data-cms-address>Osaka, Osaka 530-0014, Japan</li>
           </ul>
         </div>
       </div>
@@ -133,5 +129,6 @@
 
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
+<script src="js/cms.js"></script>
 </body>
 </html>
