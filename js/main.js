@@ -91,7 +91,10 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Year */
   document.querySelectorAll(".year").forEach(el => (el.textContent = new Date().getFullYear()));
 
-  /* Request form → email via FormSubmit (no backend) */
+  /* Request form
+     - backend set in js/config.js → POST JSON to {apiBase}/supply-requests (see docs/CMS-API.md)
+     - otherwise → email via FormSubmit (no backend) */
+  const API = ((window.SCM_CONFIG && window.SCM_CONFIG.apiBase) || "").replace(/\/+$/, "");
   const form = document.getElementById("supply-form");
   if (form) {
     const status = document.getElementById("form-status");
@@ -104,13 +107,33 @@ document.addEventListener("DOMContentLoaded", () => {
       status.className = "status";
 
       const data = new FormData(form);
-      data.append("_subject", `Supply Request — ${data.get("Ship Name")} @ ${data.get("Desired Port")}`);
       try {
-        const res = await fetch(`https://formsubmit.co/ajax/${ORDER_EMAIL}`, {
-          method: "POST", headers: { Accept: "application/json" }, body: data
-        });
-        const json = await res.json().catch(() => ({}));
-        if (!res.ok || String(json.success) === "false") throw new Error(json.message || "failed");
+        let res, json;
+        if (API) {
+          if (data.get("_honey")) throw new Error("spam"); // bots fill the hidden field
+          res = await fetch(`${API}/supply-requests`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({
+              contact_name: data.get("Contact Person Name") || "",
+              ship_name: data.get("Ship Name") || "",
+              ship_email: data.get("email") || "",
+              port: data.get("Desired Port") || "",
+              eta: data.get("ETA to Port") || "",
+              details: data.get("Order Request Detail") || "",
+              lang: document.documentElement.lang || "en"
+            })
+          });
+          json = await res.json().catch(() => ({}));
+          if (!res.ok || json.ok === false) throw new Error(json.message || "failed");
+        } else {
+          data.append("_subject", `Supply Request — ${data.get("Ship Name")} @ ${data.get("Desired Port")}`);
+          res = await fetch(`https://formsubmit.co/ajax/${ORDER_EMAIL}`, {
+            method: "POST", headers: { Accept: "application/json" }, body: data
+          });
+          json = await res.json().catch(() => ({}));
+          if (!res.ok || String(json.success) === "false") throw new Error(json.message || "failed");
+        }
         status.className = "status ok";
         status.textContent = t("f.ok");
         form.reset();

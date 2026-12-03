@@ -1,0 +1,60 @@
+{
+  "ports": [
+    {
+      "id": "th",
+      "country_en": "Thailand",
+      "country_my": "ထိုင်း",
+      "country_ja": "タイ",
+      "city_en": "Bangkok",
+      "city_my": "ဘန်ကောက်",
+      "city_ja": "バンコク",
+      "flag": "images/flags/th.svg"
+    },
+    {
+      "id": "sg",
+      "country_en": "Singapore",
+      "country_my": "စင်ကာပူ",
+      "country_ja": "シンガポール",
+      "city_en": "Singapore",
+      "city_my": "စင်ကာပူ",
+      "city_ja": "シンガポール",
+      "flag": "images/flags/sg.svg"
+    },
+    {
+      "id": "ph",
+      "country_en": "Philippines",
+      "country_my": "ဖိလစ်ပိုင်",
+      "country_ja": "フィリピン",
+      "city_en": "Manila",
+      "city_my": "မနီလာ",
+      "city_ja": "マニラ",
+      "flag": "images/flags/ph.svg"
+    },
+    {
+      "id": "vn",
+      "country_en": "Vietnam",
+      "country_my": "ဗီယက်နမ်",
+      "country_ja": "ベトナム",
+      "city_en": "Hanoi · Ho Chi Minh",
+      "city_my": "ဟနွိုင်း · ဟိုချီမင်း",
+      "city_ja": "ハノイ・ホーチミン",
+      "flag": "images/flags/vn.svg"
+    }
+  ],
+  "also": [
+    {
+      "id": "cn",
+      "name_en": "Shanghai, China",
+      "name_my": "ရှန်ဟိုင်း၊ တရုတ်",
+      "name_ja": "中国・上海",
+      "flag": "images/flags/cn.svg"
+    },
+    {
+      "id": "au",
+      "name_en": "Port Botany, Australia",
+      "name_my": "Port Botany၊ ဩစတြေးလျ",
+      "name_ja": "オーストラリア・ボタニー港",
+      "flag": "images/flags/au.svg"
+    }
+  ]
+}

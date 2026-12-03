@@ -1,4 +1,6 @@
-# ShipChandler Myanmar — content admin (Sveltia CMS, Decap-compatible config)
+# ShipChandler Myanmar — INTERIM content admin (Sveltia CMS, Decap-compatible config)
+# It edits the mock files in content/*.json. Once the real backend + admin portal
+# are live (js/config.js → apiBase), this folder can be deleted.
 # Open /admin on the live site and sign in with a GitHub token. See README.md.
 
 backend:
@@ -34,6 +36,7 @@ collections:
             summary: "{{fields.title_en}}"
             collapsed: true
             fields:
+              - { name: id, label: "ID (short, no spaces, never change)", widget: string, pattern: ['^[a-z0-9-]+$', "lowercase letters, numbers and - only"], hint: "e.g. drinks" }
               - { name: title_en, label: "Category name (English)", widget: string }
               - { name: title_my, label: "Category name (မြန်မာ)", widget: string, required: false }
               - { name: title_ja, label: "Category name (日本語)", widget: string, required: false }
@@ -66,6 +69,7 @@ collections:
                 summary: "{{fields.name_en}}"
                 collapsed: true
                 fields:
+                  - { name: id, label: "ID (short, no spaces, never change)", widget: string, pattern: ['^[a-z0-9-]+$', "lowercase letters, numbers and - only"], hint: "e.g. coffee-mix" }
                   - { name: image, label: Photo, widget: image, required: false, hint: "Square photo works best (1:1), at least 600 × 600 px." }
                   - { name: name_en, label: "Name (English)", widget: string }
                   - { name: name_my, label: "Name (မြန်မာ)", widget: string, required: false }
@@ -73,6 +77,42 @@ collections:
                   - { name: note_en, label: "Note — size, pack, price… (English)", widget: string, required: false }
                   - { name: note_my, label: "Note (မြန်မာ)", widget: string, required: false }
                   - { name: note_ja, label: "Note (日本語)", widget: string, required: false }
+
+  - name: ports
+    label: Asian Ports
+    editor: { preview: false }
+    files:
+      - name: ports
+        label: Ports list (Home page)
+        file: content/ports.json
+        fields:
+          - name: ports
+            label: Port cards
+            label_singular: Port
+            widget: list
+            summary: "{{fields.country_en}} — {{fields.city_en}}"
+            collapsed: true
+            fields:
+              - { name: id, label: "ID (e.g. country code)", widget: string }
+              - { name: flag, label: Flag image, widget: image }
+              - { name: country_en, label: "Country (English)", widget: string }
+              - { name: country_my, label: "Country (မြန်မာ)", widget: string, required: false }
+              - { name: country_ja, label: "Country (日本語)", widget: string, required: false }
+              - { name: city_en, label: "Port / city (English)", widget: string }
+              - { name: city_my, label: "Port / city (မြန်မာ)", widget: string, required: false }
+              - { name: city_ja, label: "Port / city (日本語)", widget: string, required: false }
+          - name: also
+            label: '"Also" ports (small pills under the cards)'
+            label_singular: Port
+            widget: list
+            summary: "{{fields.name_en}}"
+            collapsed: true
+            fields:
+              - { name: id, label: "ID", widget: string }
+              - { name: flag, label: Flag image, widget: image }
+              - { name: name_en, label: "Name (English)", widget: string }
+              - { name: name_my, label: "Name (မြန်မာ)", widget: string, required: false }
+              - { name: name_ja, label: "Name (日本語)", widget: string, required: false }
 
   - name: site
     label: Site settings

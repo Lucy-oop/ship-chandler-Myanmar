@@ -21,7 +21,20 @@ All visible text is the client's copy. The English, Myanmar and Japanese version
 - `images/products/`: product photos. `images/samples/`: spare illustrated placeholders (marked "SAMPLE"), not currently used.
 - `images/uploads/`: photos uploaded through the admin.
 
-## Admin panel (content editing)
+## CMS / backend
+All editable content is loaded at runtime by `js/cms.js`:
+
+| Content | Source while `apiBase` is empty | Backend endpoint |
+|---|---|---|
+| Contact details, page photos | `content/site.json` | `GET /site` |
+| Product categories and products | `content/products.json` | `GET /products` |
+| Asian Ports (Home) | `content/ports.json` | `GET /ports` |
+| Text overrides (any language) | `content/texts.json` | `GET /texts` |
+| Request Supply form | emails via FormSubmit | `POST /supply-requests` |
+
+To connect a backend, set `apiBase` in **`js/config.js`**. The full API contract (fields, examples, CORS, image rules, admin portal checklist) is in **[docs/CMS-API.md](docs/CMS-API.md)**.
+
+## Interim admin panel (until the real admin portal is ready)
 Open **`/admin`** on the live site, e.g. https://lucy-oop.github.io/ship-chandler-Myanmar/admin/
 
 It uses [Sveltia CMS](https://github.com/sveltia/sveltia-cms) (free). Every save is a commit to this GitHub repository, and the live site updates a minute or two later. There is no server or database.
