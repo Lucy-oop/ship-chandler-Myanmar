@@ -66,7 +66,7 @@ collections:
                 summary: "{{fields.name_en}}"
                 collapsed: true
                 fields:
-                  - { name: image, label: Photo, widget: image, required: false, hint: "Landscape photo works best (4:3)." }
+                  - { name: image, label: Photo, widget: image, required: false, hint: "Square photo works best (1:1), at least 600 × 600 px." }
                   - { name: name_en, label: "Name (English)", widget: string }
                   - { name: name_my, label: "Name (မြန်မာ)", widget: string, required: false }
                   - { name: name_ja, label: "Name (日本語)", widget: string, required: false }

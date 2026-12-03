@@ -17,7 +17,7 @@
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/coffee-mix.svg"
+          "image": "images/products/coffee-mix.png"
         },
         {
           "name_en": "Burmese Tea Mix",
@@ -26,7 +26,7 @@
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/tea-mix.svg"
+          "image": "images/products/tea-mix.png"
         },
         {
           "name_en": "Dry Tea Leaves",
@@ -35,7 +35,7 @@
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/tea-leaves.svg"
+          "image": "images/products/tea-leaves.png"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/laphet.svg"
+          "image": "images/products/laphet.png"
         },
         {
           "name_en": "Fried Double Beans",
@@ -65,16 +65,25 @@
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/fried-beans.svg"
+          "image": "images/products/fried-beans.png"
         },
         {
-          "name_en": "Crispy Fried Fish",
-          "name_my": "ငါးခြောက်ကြော်",
-          "name_ja": "揚げ干し魚",
+          "name_en": "Dried Fish Snack",
+          "name_my": "ငါးခြောက်",
+          "name_ja": "干し魚スナック",
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/fried-fish.svg"
+          "image": "images/products/dried-fish.png"
+        },
+        {
+          "name_en": "Bean Flour",
+          "name_my": "ပဲမှုန့်",
+          "name_ja": "豆粉",
+          "note_en": "",
+          "note_my": "",
+          "note_ja": "",
+          "image": "images/products/bean-flour.png"
         }
       ]
     },
@@ -95,7 +104,7 @@
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/jaggery.svg"
+          "image": "images/products/palm-jaggery.png"
         },
         {
           "name_en": "Tamarind Sweets",

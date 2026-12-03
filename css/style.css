@@ -805,3 +805,10 @@ html[lang="my"] .pitem figcaption { line-height: 1.8; }
   .pitem figcaption { padding: 10px; }
   .pitem figcaption strong { font-size: .9rem; }
 }
+
+/* Product photos are square packshots: square cards, same size in every category */
+.pgrid { grid-template-columns: repeat(4, 1fr); }
+.pimg { aspect-ratio: 1 / 1; }
+.pimg img { background: #fff; }
+@media (max-width: 1040px) { .pgrid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 680px)  { .pgrid { grid-template-columns: repeat(2, 1fr); } }
