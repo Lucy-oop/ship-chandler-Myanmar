@@ -18,7 +18,7 @@ All visible text is the client's copy. The English, Myanmar and Japanese version
 - `images/world-map.svg`: the international-routes map behind "Asian Ports".
 - `images/flags/`: country flags.
 
-- `images/samples/`: illustrated **sample** product images (marked "SAMPLE"). Replace them with real photos in the admin.
+- `images/products/`: product photos. `images/samples/`: spare illustrated placeholders (marked "SAMPLE"), not currently used.
 - `images/uploads/`: photos uploaded through the admin.
 
 ## Admin panel (content editing)

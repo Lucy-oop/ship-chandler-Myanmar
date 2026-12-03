@@ -107,22 +107,22 @@
           "image": "images/products/palm-jaggery.png"
         },
         {
-          "name_en": "Tamarind Sweets",
-          "name_my": "မန်ကျည်းယို",
-          "name_ja": "タマリンド菓子",
+          "name_en": "Assorted Burmese Sweets",
+          "name_my": "မုန့်ချိုမျိုးစုံ",
+          "name_ja": "ミャンマー菓子 詰め合わせ",
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/tamarind.svg"
+          "image": "images/products/desserts.png"
         },
         {
-          "name_en": "Banana Chips",
-          "name_my": "ငှက်ပျောသီးကြော်",
-          "name_ja": "バナナチップス",
+          "name_en": "Assorted Snacks",
+          "name_my": "မုန့်မျိုးစုံ",
+          "name_ja": "スナック各種",
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/banana-chips.svg"
+          "image": "images/products/snack.png"
         }
       ]
     },
@@ -137,22 +137,22 @@
       "color": "c4",
       "products": [
         {
-          "name_en": "Thanaka Paste",
+          "name_en": "Thanaka Cream",
           "name_my": "သနပ်ခါး",
-          "name_ja": "タナカ（天然化粧品）",
+          "name_ja": "タナカクリーム",
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/thanaka.svg"
+          "image": "images/products/thanaka.png"
         },
         {
-          "name_en": "Herbal Soap",
+          "name_en": "Bar Soap",
           "name_my": "ဆပ်ပြာ",
-          "name_ja": "ハーブ石けん",
+          "name_ja": "固形石けん",
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/soap.svg"
+          "image": "images/products/soap.png"
         },
         {
           "name_en": "Toothpaste",
@@ -161,7 +161,7 @@
           "note_en": "",
           "note_my": "",
           "note_ja": "",
-          "image": "images/samples/toothpaste.svg"
+          "image": "images/products/toothpaste.png"
         }
       ]
     }
